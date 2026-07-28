@@ -5,5 +5,5 @@ class details {
     }
     
 }
-let m = new details("Velu", "velu12@gmail.com")
+let m = new details("Mani", "Mani@gmail.com")
 m.details()
