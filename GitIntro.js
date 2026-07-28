@@ -6,4 +6,4 @@ name()
 function greetings() {
   console.log("Hello");
 }
-gretting()
+greetings()
